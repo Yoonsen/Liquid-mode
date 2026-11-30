@@ -12,7 +12,7 @@ without scrolling in two directions, yet page images are treated as exempt. Read
 not exempt. The usual remedy is OCR-based text, but OCR fails or lacks training data exactly where heritage material
 is most interesting: blackletter, worn type, unusual layouts, historical orthography, handwriting and mathematics. In-copyright material is often shown only as page images, with the text withheld.
 
-We present **Tilereflow**, a script-agnostic reader that reflows page images in the browser *without recognising
+We present Tilereflow, a script-agnostic reader that reflows page images in the browser *without recognising
 any characters*. It combines well-established document-image techniques with the layout engine every browser
 already has. A first level of recursive XY-cut (Nagy & Seth, 1984) splits the page into text blocks: empty gutters
 and dark strips separate columns or the two pages of an opening, and rows that cross a gutter
@@ -42,8 +42,8 @@ visibly misaligned word pairs (≥ 3 px) at line breaks from 18.4 % to 10.9 %, t
 stitching produced no false joins after constraining hyphens to the middle of the x-height band. Block detection
 left all 23 tested single-column book pages intact while splitting two-column pages and manuscript openings.
 
-Our second contribution concerns the code rather than the algorithm. The repository is designed to be **adapted
-by a researcher's own AI coding agent**. A single, tool-neutral instruction file (`AGENTS.md`) describes the
+Our second contribution concerns the code rather than the algorithm. The repository is designed to be adapted
+by a researcher's own AI coding agent. A single, tool-neutral instruction file (`AGENTS.md`) describes the
 architecture, test pages, release routine and a hand-over protocol for work interrupted mid-task; console helpers
 and a regression set let an agent measure its own changes. Everything a local variant usually changes – name,
 appearance and the shelves of books and manuscripts with their IIIF sources – lives in one configuration file. The
