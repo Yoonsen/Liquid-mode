@@ -1,5 +1,5 @@
 ---
-title: "Tilereflow: Old Algorithms, New Layout Engine — Script-Agnostic, OCR-Free Reflow of IIIF Page Images in the Browser"
+title: "Tilereflow: Old Algorithms, New Layout Engine — Script-Agnostic, OCR-Free Reflow of Page Images in the Browser"
 ---
 
 **Lars G. Bagøien Johnsen**, National Library of Norway, Research Department\

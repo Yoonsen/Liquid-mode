@@ -1,4 +1,4 @@
-# Tilereflow: Old Algorithms, New Layout Engine — Script-Agnostic, OCR-Free Reflow of IIIF Page Images in the Browser
+# Tilereflow: Old Algorithms, New Layout Engine — Script-Agnostic, OCR-Free Reflow of Page Images in the Browser
 
 > Arbeidsutkast til DH2027 Galway. Frist: 30.11.2026 AoE (= tirsdag 1.12. kl. 12:59 norsk tid). Før innsending:
 > sjekk ordgrense, krav om anonymisering, malen i innsendingssystemet og grensen for antall bidrag per person.
